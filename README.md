@@ -7,7 +7,7 @@
 
 🎓 I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
 
-🌐 I'm into **software engineering, networking and infrastructure**. I'm just as curious about how a request gets to a server as I am about what the code does when it gets there.
+🌐 I'm into **software engineering, networking, infrastructure and AI**. I'm just as curious about how a request gets to a server as I am about what the code does when it gets there.
 
 🐈 I learn best by tinkering. If something starts working and I don't know why, I'll try to break it again just to find out.
 
