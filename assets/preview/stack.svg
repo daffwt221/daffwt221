@@ -8,9 +8,7 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 .flow{stroke-dasharray:6 114;animation:flow 3.2s linear infinite}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<g transform="translate(0 6)" fill="#C6B4FF">
-  <path id="bracket" d="M5 4H7V7H5V9H3V12H5V14H7V17H5V15H3V13H1V12H0V9H1V8H3V6H5Z"/>
-  <use href="#bracket" transform="translate(24 0) scale(-1 1)"/>
-  <path d="M13 1H16V5H15V9H14V13H13V17H12V20H9V16H10V12H11V8H12V4H13Z"/>
+<g transform="translate(0 4)" fill="none" stroke="#C6B4FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m7 7-5 5 5 5 M14.5 4l-5 16 M17 7l5 5-5 5"/>
 </g>
 <text x="35" y="23" font-size="21" fill="#F5F5F8" font-weight="700">Technologies</text><path d="M209 16H836" fill="none" stroke="#30313B" stroke-width="2" /><path d="M209 16H836" fill="none" stroke="#C6B4FF" stroke-width="2" class="flow" opacity=".67"/></svg>
