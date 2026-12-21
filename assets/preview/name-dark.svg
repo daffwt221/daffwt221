@@ -3,7 +3,7 @@
   <style>
     text { font: 700 29px Consolas, "Liberation Mono", monospace; fill: #f0f6fc; }
     .welcome { font-size: 19px; font-weight: 400; fill: #c9cad3; }
-    .cursor { fill: #A78BFA; }
+    .cursor { fill: #C6B4FF; }
     .intro, .selection, .name-caret { opacity: 0; }
     /* The completed header is also the static, reduced-motion view. */
     @media (prefers-reduced-motion: no-preference) {

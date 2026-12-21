@@ -8,4 +8,4 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 .flow{stroke-dasharray:6 114;animation:flow 3.2s linear infinite}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="1" y="13" width="16" height="5" fill="#ffc177" /><rect x="7" y="7" width="5" height="17" fill="#ffc177" /><text x="32" y="23" font-size="21" fill="#fff0ce" font-weight="700">snek</text><path d="M105 16H836" fill="none" stroke="#264054" stroke-width="2" /><path d="M105 16H836" fill="none" stroke="#76e3cd" stroke-width="2" class="flow" opacity=".67"/></svg>
+<rect x="1" y="13" width="16" height="5" fill="#C6B4FF" /><rect x="7" y="7" width="5" height="17" fill="#C6B4FF" /><text x="32" y="23" font-size="21" fill="#F5F5F8" font-weight="700">snek</text><path d="M105 16H836" fill="none" stroke="#30313B" stroke-width="2" /><path d="M105 16H836" fill="none" stroke="#C6B4FF" stroke-width="2" class="flow" opacity=".67"/></svg>
