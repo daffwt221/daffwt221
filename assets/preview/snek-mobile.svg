@@ -8,4 +8,9 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 .flow{stroke-dasharray:6 114;animation:flow 3.2s linear infinite}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="1" y="13" width="16" height="5" fill="#C6B4FF" /><rect x="7" y="7" width="5" height="17" fill="#C6B4FF" /><text x="32" y="23" font-size="21" fill="#F5F5F8" font-weight="700">snek</text><path d="M105 16H380" fill="none" stroke="#30313B" stroke-width="2" /><path d="M105 16H380" fill="none" stroke="#C6B4FF" stroke-width="2" class="flow" opacity=".67"/></svg>
+<g transform="translate(0 5)" fill="#C6B4FF">
+  <path d="M0 17H3V19H16V17H18V15H16V13H6V11H4V5H6V3H11V1H19V3H21V9H11V7H8V9H10V10H18V12H21V14H22V19H20V21H2V19H0Z"/>
+  <rect x="16" y="3" width="2.5" height="2.5" fill="#141416"/>
+  <path d="M21 7H24V9H21Z" fill="#EF9DAF" class="blink"/>
+</g>
+<text x="35" y="23" font-size="21" fill="#F5F5F8" font-weight="700">snek</text><path d="M105 16H380" fill="none" stroke="#30313B" stroke-width="2" /><path d="M105 16H380" fill="none" stroke="#C6B4FF" stroke-width="2" class="flow" opacity=".67"/></svg>
