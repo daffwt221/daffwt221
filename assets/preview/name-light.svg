@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="46" viewBox="0 0 320 46" role="img" aria-labelledby="name">
+  <title id="name">Alexandre Andrade</title>
+  <style>
+    text { font: 700 32px "Segoe UI", Arial, sans-serif; letter-spacing: -0.8px; fill: #1f2937; }
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: pass 1.65s ease-in-out .18s both; }
+      @keyframes pass {
+        from { transform: translateX(-120px); }
+        to { transform: translateX(324px); }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="shine">
+      <stop stop-color="#087c73" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#087c73"/>
+      <stop offset="1" stop-color="#087c73" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="letters">
+      <text x="0" y="34" style="fill:white">Alexandre Andrade</text>
+    </mask>
+  </defs>
+  <text x="0" y="34">Alexandre Andrade</text>
+  <g mask="url(#letters)">
+    <rect class="sweep" x="0" y="0" width="116" height="46" fill="url(#shine)" transform="translate(-120 0)"/>
+  </g>
+</svg>

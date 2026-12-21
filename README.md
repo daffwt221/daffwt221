@@ -1,7 +1,11 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/preview/header-mobile.svg">
-  <img width="100%" src="assets/preview/header.svg" alt="Alexandre Andrade Final-year Computer Engineering student at ESTGV. Interested in infrastructure, networking, observability and software engineering. I like building things that solve problems I actually have.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/preview/name-dark.svg">
+  <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade">
 </picture>
+
+Final-year Computer Engineering student at ESTGV.<br><br>
+Interested in infrastructure, networking, observability and software engineering.<br>
+I like building things that solve problems I actually have.
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
