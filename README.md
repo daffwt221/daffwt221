@@ -3,6 +3,8 @@
   <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade">
 </picture>
 
+<hr>
+
 Final-year Computer Engineering student at ESTGV.<br><br>
 Interested in infrastructure, networking, observability and software engineering.<br>
 I like building things that solve problems I actually have.
