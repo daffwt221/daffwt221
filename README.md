@@ -3,7 +3,7 @@
   <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade — Welcome to my GitHub page!">
 </picture>
 
-<hr>
+<img src="assets/preview/divider.svg" width="100%" height="2" alt="">
 
 🎓 I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
 
