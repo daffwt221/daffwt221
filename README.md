@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/preview/name-dark.svg">
-  <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade">
+  <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade — Welcome to my GitHub page!">
 </picture>
 
 <hr>
