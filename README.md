@@ -21,11 +21,18 @@
   <img width="100%" src="assets/preview/projects.svg" alt="Projects">
 </picture>
 
+<!-- Keep adjacent cards together. Inline whitespace makes two 50% images wrap. -->
 <p align="center">
-  <a href="https://github.com/daffwt221/homelab-raspberry-network-stack"><img width="410" src="assets/preview/homelab.svg" alt="Homelab — Self-hosted infrastructure running on a Raspberry Pi, with Docker, Ansible, Tailscale, Caddy, Prometheus, Grafana, DNS and private networking."></a>
-  <a href="https://github.com/daffwt221/pitchshifter"><img width="410" src="assets/preview/pitchshifter.svg" alt="PitchShifter — Firefox extension for independent pitch and playback-speed control, built around the Web Audio API and AudioWorklets."></a>
-  <a href="https://github.com/daffwt221/PCSpeedAPP-showcase"><img width="410" src="assets/preview/pcspeedapp.svg" alt="PCSpeedAPP — Showcase of my 2023 PAP: a web application for managing computer-repair workflows, customers and repair orders."></a>
-  <a href="https://github.com/daffwt221/PRUMO"><img width="410" src="assets/preview/prumo.svg" alt="PRUMO — A private personal-finance application currently in development."></a>
+  <a href="https://github.com/daffwt221/homelab-raspberry-network-stack"><picture><source
+    media="(min-width: 1100px)" width="50%" srcset="assets/preview/homelab.svg"><img
+    width="100%" src="assets/preview/homelab.svg" alt="Homelab — Self-hosted infrastructure running on a Raspberry Pi, with Docker, Ansible, Tailscale, Caddy, Prometheus, Grafana, DNS and private networking."></picture></a><a href="https://github.com/daffwt221/pitchshifter"><picture><source
+    media="(min-width: 1100px)" width="50%" srcset="assets/preview/pitchshifter.svg"><img
+    width="100%" src="assets/preview/pitchshifter.svg" alt="PitchShifter — Firefox extension for independent pitch and playback-speed control, built around the Web Audio API and AudioWorklets."></picture></a><br>
+  <a href="https://github.com/daffwt221/PCSpeedAPP-showcase"><picture><source
+    media="(min-width: 1100px)" width="50%" srcset="assets/preview/pcspeedapp.svg"><img
+    width="100%" src="assets/preview/pcspeedapp.svg" alt="PCSpeedAPP — Showcase of my 2023 PAP: a web application for managing computer-repair workflows, customers and repair orders."></picture></a><a href="https://github.com/daffwt221/PRUMO"><picture><source
+    media="(min-width: 1100px)" width="50%" srcset="assets/preview/prumo.svg"><img
+    width="100%" src="assets/preview/prumo.svg" alt="PRUMO — A private personal-finance application currently in development."></picture></a>
 </p>
 
 <picture>
