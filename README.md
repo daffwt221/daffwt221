@@ -5,11 +5,11 @@
 
 <hr>
 
-I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
+🎓 I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
 
-My Raspberry Pi 2B has **1 GB of RAM**. It filters DNS traffic, serves files and monitors my network. I keep wondering what else I can fit on it.
+🌐 I'm into **software engineering, networking and infrastructure**. I'm just as curious about how a request gets to a server as I am about what the code does when it gets there.
 
-I like building things that solve problems I actually have. Sometimes that means running my own infrastructure. Sometimes it means changing the key of a song without changing its tempo.
+🐈 I learn best by tinkering. If something starts working and I don't know why, I'll try to break it again just to find out.
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
