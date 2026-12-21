@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="2" viewBox="0 0 840 2" preserveAspectRatio="none">
+<style id="theme">
+:root {
+  --accent: #C6B4FF;
+}
+</style><rect width="840" height="2" rx="1" fill="var(--accent)"/></svg>

@@ -1,73 +1,46 @@
-<div align="left">
-  <img align="right" height="150" src="./assets/cat.gif" alt="Pixel art cat" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/preview/name-dark.svg">
+  <img width="320" src="assets/preview/name-light.svg" alt="Alexandre Andrade — Welcome to my GitHub page!">
+</picture>
 
-  <h3>Alexandre Andrade</h3>
+<img src="assets/preview/divider.svg" width="100%" height="2" alt="">
 
-  Final-year Computer Engineering student at ESTGV.<br><br>
-  Interested in infrastructure, networking, observability and software engineering.<br>
-  I like building things that solve problems I actually have.
-</div>
+🎓 I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
 
-<br clear="both">
+🌐 I'm into **software engineering, networking, infrastructure and AI**. I'm just as curious about how a request gets to a server as I am about what the code does when it gets there.
 
----
+🐈 I learn best by tinkering. If something starts working and I don't know why, I'll try to break it again just to find out.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/daffwt221/daffwt221/stats-output/stats.svg?v=2" height="150" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/daffwt221/daffwt221/languages-output/languages.svg?v=2" height="150" alt="Top languages" />
-</div>
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
+  <img width="100%" src="assets/preview/stats.svg" alt="297 commits, 39 pull requests, 5 stars earned, 2 issues. Top languages: Python, JavaScript, Shell, CSS, HTML, C.">
+</picture>
 
----
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/projects-mobile.svg">
+  <img width="100%" src="assets/preview/projects.svg" alt="Projects">
+</picture>
 
-### Projects
+<p align="center">
+  <a href="https://github.com/daffwt221/homelab-raspberry-network-stack"><img width="410" src="assets/preview/homelab.svg" alt="Homelab — Self-hosted infrastructure running on a Raspberry Pi, with Docker, Ansible, Tailscale, Caddy, Prometheus, Grafana, DNS and private networking."></a>
+  <a href="https://github.com/daffwt221/pitchshifter"><img width="410" src="assets/preview/pitchshifter.svg" alt="PitchShifter — Firefox extension for independent pitch and playback-speed control, built around the Web Audio API and AudioWorklets."></a>
+  <a href="https://github.com/daffwt221/PCSpeedAPP-showcase"><img width="410" src="assets/preview/pcspeedapp.svg" alt="PCSpeedAPP — Showcase of my 2023 PAP: a web application for managing computer-repair workflows, customers and repair orders."></a>
+  <a href="https://github.com/daffwt221/PRUMO"><img width="410" src="assets/preview/prumo.svg" alt="PRUMO — A private personal-finance application currently in development."></a>
+</p>
 
-**[Homelab](https://github.com/daffwt221/homelab-raspberry-network-stack)**  
-Self-hosted infrastructure running on a Raspberry Pi, with Docker, Ansible, Tailscale, Caddy, Prometheus, Grafana, DNS and private networking.
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/stack-mobile.svg">
+  <img width="100%" src="assets/preview/stack.svg" alt="Technologies">
+</picture>
 
-**[PitchShifter](https://github.com/daffwt221/pitchshifter)**  
-Firefox extension for independent pitch and playback-speed control, built around the Web Audio API and AudioWorklets.
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/technologies-mobile.svg">
+  <img width="100%" src="assets/preview/technologies.svg" alt="Linux, Docker, Ansible, Grafana, Prometheus, PostgreSQL, Git, Python, Java, C, JavaScript, TypeScript, React, PHP">
+</picture>
 
-**[PCSpeedAPP](https://github.com/daffwt221/PCSpeedAPP-showcase)**  
-Showcase of my 2023 PAP: a web application for managing computer-repair workflows, customers and repair orders.
-<!-- private project -->
-**[PRUMO](https://github.com/daffwt221/PRUMO)**   
-A private personal-finance application currently in development.
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/snek-mobile.svg">
+  <img width="100%" src="assets/preview/snek.svg" alt="snek">
+</picture>
 
----
-
-### Technologies
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="Linux" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="32" alt="Ansible" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="32" alt="Grafana" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="32" alt="Prometheus" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" alt="Java" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="32" alt="PHP" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="32" alt="C" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" />
-</div>
-
----
-🐍 **snek**
-
-<img src="https://raw.githubusercontent.com/daffwt221/daffwt221/snake-output/snake-dark.svg" alt="Contribution snake" />
+<img width="100%" src="assets/preview/snake.svg" alt="Contribution snake">
