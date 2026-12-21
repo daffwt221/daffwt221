@@ -9,7 +9,7 @@
     /* The final two lines are visible by default, including with reduced motion. */
     @media (prefers-reduced-motion:no-preference) {
       .intro,.greeting,.selection,.intro-caret,.typing-name,.name-caret,
-      .typing-welcome,.last-caret,.hand,.emoji {
+      .typing-welcome,.last-caret,.hand,.emoji,.mark {
         animation-duration:28s;animation-iteration-count:infinite;animation-timing-function:step-end;
       }
       .intro { animation-name:intro }
@@ -22,6 +22,13 @@
       .last-caret { animation-name:last-caret }
       .hand { animation-name:wave;animation-timing-function:ease-in-out;transform-origin:20px -3px }
       .emoji { animation-name:emoji }
+      .mark { animation-name:present;transform-origin:164.8px 58.8px }
+      @keyframes present {
+        0%,17.5% {opacity:0;transform:translateY(5px) scale(.3) rotate(-24deg);animation-timing-function:ease-out}
+        18.45% {opacity:1;transform:scale(1.16) rotate(6deg);animation-timing-function:ease-in-out}
+        19.2%,93% {opacity:1;transform:scale(1) rotate(0)}
+        93.25%,100% {opacity:0}
+      }
       @keyframes intro { 0% {opacity:1} 7.2%,100% {opacity:0} }
       @keyframes greeting {
         0%,.6% {transform:translateX(-160px);animation-timing-function:steps(10)}
@@ -29,7 +36,7 @@
       }
       @keyframes select-all { 0% {opacity:0} 5.2%,100% {opacity:1} }
       @keyframes before-selection { 0% {opacity:1} 5.2%,100% {opacity:0} }
-      /* Keep the completed lines from 5.46s to 25.48s, then backspace in reverse order. */
+      /* Keep the completed lines from 5.74s to 25.76s, then backspace in reverse order. */
       @keyframes type-name {
         0%,8% {transform:translateX(-272px);animation-timing-function:steps(17)}
         13%,96% {transform:translateX(0);animation-timing-function:steps(17)}
@@ -37,12 +44,13 @@
       }
       @keyframes name-caret { 0%,14.5% {opacity:0} 7.2%,95.5%,100% {opacity:1} }
       @keyframes type-welcome {
-        0%,15% {transform:translateX(-242px);animation-timing-function:steps(14)}
-        18% {transform:translateX(-88px)}
-        18.25% {transform:translateX(-66px);animation-timing-function:steps(6)}
-        19.5%,91% {transform:translateX(0);animation-timing-function:steps(6)}
-        92.1% {transform:translateX(-66px)}
-        92.35% {transform:translateX(-88px);animation-timing-function:steps(14)}
+        0%,14.75% {transform:translateX(-242px);animation-timing-function:steps(14)}
+        17.4% {transform:translateX(-88px)}
+        17.5% {transform:translateX(-66px)}
+        19.25% {transform:translateX(-66px);animation-timing-function:steps(6)}
+        20.5%,92% {transform:translateX(0);animation-timing-function:steps(6)}
+        93% {transform:translateX(-66px)}
+        93.25% {transform:translateX(-88px);animation-timing-function:steps(14)}
         95%,100% {transform:translateX(-242px)}
       }
       @keyframes last-caret {
@@ -81,8 +89,11 @@
   </g>
     <g clip-path="url(#line)">
       <text class="welcome" y="65" textLength="143" lengthAdjust="spacingAndGlyphs">Welcome to my</text>
-      <g transform="translate(154 48) scale(.9)" fill="#1f2937"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></g>
       <text class="welcome" x="187" y="65" textLength="55" lengthAdjust="spacingAndGlyphs">page!</text>
+    </g>
+    <!-- Keep the mark outside the text clip so it can overshoot its final size. -->
+    <g class="mark">
+      <g transform="translate(154 48) scale(.9)" fill="#1f2937"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></g>
     </g>
     <g class="typing-welcome"><g class="last-caret"><rect class="cursor" x="243" y="67" width="10" height="2.5"/></g></g>
   </g>

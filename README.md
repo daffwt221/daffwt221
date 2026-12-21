@@ -5,9 +5,11 @@
 
 <hr>
 
-Final-year Computer Engineering student at ESTGV.<br><br>
-Interested in infrastructure, networking, observability and software engineering.<br>
-I like building things that solve problems I actually have.
+I'm a final-year **Computer Engineering** student at ESTGV in Viseu, Portugal.
+
+My Raspberry Pi 2B has **1 GB of RAM**. It filters DNS traffic, serves files and monitors my network. I keep wondering what else I can fit on it.
+
+I like building things that solve problems I actually have. Sometimes that means running my own infrastructure. Sometimes it means changing the key of a song without changing its tempo.
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
