@@ -18,7 +18,7 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="0.5" y="0.5" width="383" height="285" rx="7.5" fill="var(--background)" stroke="var(--accent)" stroke-opacity="0.26" stroke-width="1"/>
 <path transform="translate(21 29) scale(.84)" d="M2 12h5m10 0h5M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">323</text>
+<text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">324</text>
 <text x="54" y="60" font-size="14" fill="#C5C6D0" >Commits</text>
 <path d="M192 17v46" stroke="#323237"/>
 <path transform="translate(213 29) scale(.84)" d="M6 7v10M4 5a2 2 0 1 0 4 0 2 2 0 1 0-4 0M4 19a2 2 0 1 0 4 0 2 2 0 1 0-4 0M16 19a2 2 0 1 0 4 0 2 2 0 1 0-4 0M18 17V9q0-4-4-4h-2m3-3-3 3 3 3" stroke="#90D6BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>

@@ -18,7 +18,7 @@
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
-  <img width="100%" src="assets/preview/stats.svg" alt="323 commits, 41 pull requests, 5 stars earned, 2 issues. Top languages: Python 57.01%, JavaScript 26.03%, Shell 8.66%, CSS 4.00%, HTML 3.54%, C 0.76%.">
+  <img width="100%" src="assets/preview/stats.svg" alt="324 commits, 41 pull requests, 5 stars earned, 2 issues. Top languages: Python 57.01%, JavaScript 26.03%, Shell 8.66%, CSS 4.00%, HTML 3.54%, C 0.76%.">
 </picture>
 
 <picture>
