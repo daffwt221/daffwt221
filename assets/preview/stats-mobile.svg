@@ -16,15 +16,7 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 .flow{stroke-dasharray:6 114;animation:flow 3.2s linear infinite}
 @keyframes grow{from{transform:scaleX(0)}}.grow{transform-box:fill-box;transform-origin:left;animation:grow 1s ease-out backwards}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs>
-  <linearGradient id="outline" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="var(--accent)" stop-opacity=".52"/>
-    <stop offset="32%" stop-color="var(--accent)" stop-opacity=".14"/>
-    <stop offset="68%" stop-color="var(--accent)" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="var(--accent)" stop-opacity=".32"/>
-  </linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="383" height="285" rx="7.5" fill="var(--background)" stroke="url(#outline)" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="383" height="285" rx="7.5" fill="var(--background)" stroke="var(--accent)" stroke-opacity="0.26" stroke-width="1"/>
 <path transform="translate(21 29) scale(.84)" d="M2 12h5m10 0h5M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">297</text>
 <text x="54" y="60" font-size="14" fill="#C5C6D0" >Commits</text>
