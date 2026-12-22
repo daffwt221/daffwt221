@@ -12,8 +12,13 @@
 🐈 I learn best by tinkering. If something starts working and I don't know why, I'll try to break it again just to find out.
 
 <picture>
+  <source media="(max-width: 767px)" srcset="assets/preview/stats-title-mobile.svg">
+  <img width="100%" src="assets/preview/stats-title.svg" alt="GitHub Stats — All time">
+</picture>
+
+<picture>
   <source media="(max-width: 767px)" srcset="assets/preview/stats-mobile.svg">
-  <img width="100%" src="assets/preview/stats.svg" alt="297 commits, 39 pull requests, 5 stars earned, 2 issues. Top languages: Python, JavaScript, Shell, CSS, HTML, C.">
+  <img width="100%" src="assets/preview/stats.svg" alt="323 commits, 41 pull requests, 5 stars earned, 2 issues. Top languages: Python 57.01%, JavaScript 26.03%, Shell 8.66%, CSS 4.00%, HTML 3.54%, C 0.76%.">
 </picture>
 
 <picture>

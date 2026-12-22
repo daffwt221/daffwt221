@@ -18,11 +18,11 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="0.5" y="0.5" width="383" height="285" rx="7.5" fill="var(--background)" stroke="var(--accent)" stroke-opacity="0.26" stroke-width="1"/>
 <path transform="translate(21 29) scale(.84)" d="M2 12h5m10 0h5M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">297</text>
+<text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">323</text>
 <text x="54" y="60" font-size="14" fill="#C5C6D0" >Commits</text>
 <path d="M192 17v46" stroke="#323237"/>
 <path transform="translate(213 29) scale(.84)" d="M6 7v10M4 5a2 2 0 1 0 4 0 2 2 0 1 0-4 0M4 19a2 2 0 1 0 4 0 2 2 0 1 0-4 0M16 19a2 2 0 1 0 4 0 2 2 0 1 0-4 0M18 17V9q0-4-4-4h-2m3-3-3 3 3 3" stroke="#90D6BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="246" y="37" font-size="26" fill="#90D6BC" class="metric" font-weight="700">39</text>
+<text x="246" y="37" font-size="26" fill="#90D6BC" class="metric" font-weight="700">41</text>
 <text x="246" y="60" font-size="14" fill="#C5C6D0" >Pull requests</text>
 <path transform="translate(21 105) scale(.84)" d="M12 2l3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z" stroke="#F2C486" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <text x="54" y="113" font-size="26" fill="#F2C486" class="metric" font-weight="700">5</text>
@@ -31,21 +31,24 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 <path transform="translate(213 105) scale(.84)" d="M12 2a10 10 0 1 0 .01 0M12 8v5m0 3v.2" stroke="#EF9DAF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <text x="246" y="113" font-size="26" fill="#EF9DAF" class="metric" font-weight="700">2</text>
 <text x="246" y="136" font-size="14" fill="#C5C6D0" >Issues</text>
-<rect x="20.00" y="162" width="189.04" height="8" rx="2" class="grow" fill="var(--accent)"/>
+<g id="languages">
+<rect x="20.00" y="162" width="190.41" height="8" rx="2" class="grow" fill="var(--accent)"/>
 <circle cx="24" cy="194" r="4" fill="var(--accent)"/>
-<text x="35" y="199" font-size="14" fill="#C5C6D0" >Python 56.60%</text>
-<rect x="211.04" y="162" width="87.74" height="8" rx="2" class="grow" fill="#DDDDE1"/>
+<text x="35" y="199" font-size="14" fill="#C5C6D0">Python 57.01%</text>
+<rect x="212.41" y="162" width="86.94" height="8" rx="2" class="grow" fill="#DDDDE1"/>
 <circle cx="205" cy="194" r="4" fill="#DDDDE1"/>
-<text x="216" y="199" font-size="14" fill="#C5C6D0" >JavaScript 26.27%</text>
-<rect x="300.79" y="162" width="29.19" height="8" rx="2" class="grow" fill="#91A2BA"/>
+<text x="216" y="199" font-size="14" fill="#C5C6D0">JavaScript 26.03%</text>
+<rect x="301.35" y="162" width="28.92" height="8" rx="2" class="grow" fill="#91A2BA"/>
 <circle cx="24" cy="224" r="4" fill="#91A2BA"/>
-<text x="35" y="229" font-size="14" fill="#C5C6D0" >Shell 8.74%</text>
-<rect x="331.98" y="162" width="13.49" height="8" rx="2" class="grow" fill="#90C8B3"/>
+<text x="35" y="229" font-size="14" fill="#C5C6D0">Shell 8.66%</text>
+<rect x="332.28" y="162" width="13.36" height="8" rx="2" class="grow" fill="#90C8B3"/>
 <circle cx="205" cy="224" r="4" fill="#90C8B3"/>
-<text x="216" y="229" font-size="14" fill="#C5C6D0" >CSS 4.04%</text>
-<rect x="347.47" y="162" width="11.92" height="8" rx="2" class="grow" fill="#CDA790"/>
+<text x="216" y="229" font-size="14" fill="#C5C6D0">CSS 4.00%</text>
+<rect x="347.64" y="162" width="11.82" height="8" rx="2" class="grow" fill="#CDA790"/>
 <circle cx="24" cy="254" r="4" fill="#CDA790"/>
-<text x="35" y="259" font-size="14" fill="#C5C6D0" >HTML 3.57%</text>
-<rect x="361.39" y="162" width="2.57" height="8" rx="2" class="grow" fill="#C891AA"/>
+<text x="35" y="259" font-size="14" fill="#C5C6D0">HTML 3.54%</text>
+<rect x="361.46" y="162" width="2.54" height="8" rx="2" class="grow" fill="#C891AA"/>
 <circle cx="205" cy="254" r="4" fill="#C891AA"/>
-<text x="216" y="259" font-size="14" fill="#C5C6D0" >C 0.77%</text></svg>
+<text x="216" y="259" font-size="14" fill="#C5C6D0">C 0.76%</text>
+</g>
+</svg>

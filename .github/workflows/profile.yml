@@ -1,0 +1,43 @@
+name: Refresh profile cards
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Generate stats card", "Generate languages card"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+# Both data sources run twice a day. Always read the latest pair in sequence.
+concurrency:
+  group: refresh-profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Render desktop and mobile cards
+        run: |
+          git fetch --depth=1 origin \
+            +refs/heads/stats-output:refs/remotes/origin/stats-output \
+            +refs/heads/languages-output:refs/remotes/origin/languages-output
+          git show origin/stats-output:stats.svg > "$RUNNER_TEMP/stats.svg"
+          git show origin/languages-output:languages.svg > "$RUNNER_TEMP/languages.svg"
+          python3 scripts/update_stats.py "$RUNNER_TEMP/stats.svg" "$RUNNER_TEMP/languages.svg"
+          python3 scripts/theme.py --check
+      - name: Commit changed data only
+        run: |
+          git add README.md assets/preview/stats.svg assets/preview/stats-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub metrics and language distribution"
+          git push origin HEAD:main
