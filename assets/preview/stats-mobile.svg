@@ -16,7 +16,7 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 .flow{stroke-dasharray:6 114;animation:flow 3.2s linear infinite}
 @keyframes grow{from{transform:scaleX(0)}}.grow{transform-box:fill-box;transform-origin:left;animation:grow 1s ease-out backwards}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="384" height="286" rx="14" fill="var(--background)" stroke="#26262F" stroke-width="2"/>
+<rect width="384" height="286" rx="8" fill="var(--background)" stroke="#26262F" stroke-width="2"/>
 <path transform="translate(21 29) scale(.84)" d="M2 12h5m10 0h5M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <text x="54" y="37" font-size="26" fill="var(--accent)" class="metric" font-weight="700">297</text>
 <text x="54" y="60" font-size="14" fill="#C5C6D0" >Commits</text>
