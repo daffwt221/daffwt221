@@ -33,23 +33,23 @@ text{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;letter-spacing:-.015e
 <text x="684" y="37" font-size="26" fill="#EF9DAF" class="metric" font-weight="700">2</text>
 <text x="684" y="60" font-size="14" fill="#C5C6D0" >Issues</text>
 <g id="languages">
-<rect x="20.00" y="86" width="450.38" height="8" rx="2" class="grow" fill="var(--accent)"/>
+<rect x="20.00" y="86" width="455.86" height="8" rx="2" class="grow" fill="var(--accent)"/>
 <circle cx="24" cy="118" r="4" fill="var(--accent)"/>
-<text x="35" y="123" font-size="13" fill="#C5C6D0">Python 57.01%</text>
-<rect x="472.38" y="86" width="205.64" height="8" rx="2" class="grow" fill="#DDDDE1"/>
+<text x="35" y="123" font-size="13" fill="#C5C6D0">Python 57.71%</text>
+<rect x="477.86" y="86" width="202.30" height="8" rx="2" class="grow" fill="#DDDDE1"/>
 <circle cx="175" cy="118" r="4" fill="#DDDDE1"/>
-<text x="186" y="123" font-size="13" fill="#C5C6D0">JavaScript 26.03%</text>
-<rect x="680.02" y="86" width="68.41" height="8" rx="2" class="grow" fill="#91A2BA"/>
+<text x="186" y="123" font-size="13" fill="#C5C6D0">JavaScript 25.61%</text>
+<rect x="682.16" y="86" width="67.30" height="8" rx="2" class="grow" fill="#91A2BA"/>
 <circle cx="363" cy="118" r="4" fill="#91A2BA"/>
-<text x="374" y="123" font-size="13" fill="#C5C6D0">Shell 8.66%</text>
-<rect x="750.43" y="86" width="31.60" height="8" rx="2" class="grow" fill="#90C8B3"/>
+<text x="374" y="123" font-size="13" fill="#C5C6D0">Shell 8.52%</text>
+<rect x="751.46" y="86" width="31.12" height="8" rx="2" class="grow" fill="#90C8B3"/>
 <circle cx="495" cy="118" r="4" fill="#90C8B3"/>
-<text x="506" y="123" font-size="13" fill="#C5C6D0">CSS 4.00%</text>
-<rect x="784.03" y="86" width="27.97" height="8" rx="2" class="grow" fill="#CDA790"/>
+<text x="506" y="123" font-size="13" fill="#C5C6D0">CSS 3.94%</text>
+<rect x="784.59" y="86" width="27.49" height="8" rx="2" class="grow" fill="#CDA790"/>
 <circle cx="608" cy="118" r="4" fill="#CDA790"/>
-<text x="619" y="123" font-size="13" fill="#C5C6D0">HTML 3.54%</text>
-<rect x="814.00" y="86" width="6.00" height="8" rx="2" class="grow" fill="#C891AA"/>
+<text x="619" y="123" font-size="13" fill="#C5C6D0">HTML 3.48%</text>
+<rect x="814.08" y="86" width="5.92" height="8" rx="2" class="grow" fill="#C891AA"/>
 <circle cx="730" cy="118" r="4" fill="#C891AA"/>
-<text x="741" y="123" font-size="13" fill="#C5C6D0">C 0.76%</text>
+<text x="741" y="123" font-size="13" fill="#C5C6D0">C 0.75%</text>
 </g>
 </svg>
